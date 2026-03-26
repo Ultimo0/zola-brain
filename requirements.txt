@@ -1,0 +1,14 @@
+# Core dependencies
+gradio>=4.44.0
+mistralai>=0.4.2
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+requests>=2.31.0
+sqlalchemy>=2.0.0
+
+# Security
+werkzeug>=3.0.0
+
+# Development (optionnel)
+pytest>=7.4.0
+black>=23.0.0
